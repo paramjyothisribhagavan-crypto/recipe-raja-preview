@@ -135,3 +135,4 @@ html,body{overflow-x:hidden}
 .L-fullbleed .kicker,.L-centered .kicker,.L-fullbleed .tagline,.L-centered .tagline,.L-fullbleed .edition,.L-centered .edition{color:#f3d27a;border-color:#f3d27a}
 [lang=ur] body,[lang=ks] body,[lang=sd] body{line-height:2}
 [dir=rtl] .hero{direction:rtl}
+.rounds .finale span{color:#f3d27a}
