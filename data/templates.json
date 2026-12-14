@@ -1,0 +1,225 @@
+{
+ "version": 1,
+ "templates": [
+  {
+   "code": "royal-split",
+   "name": "Royal Split",
+   "layout": "split",
+   "palette": "noir-gold",
+   "hero": "photo-right",
+   "motion": "reveal",
+   "type": "serif",
+   "active": true,
+   "weight": 1
+  },
+  {
+   "code": "darbar-fullbleed",
+   "name": "Darbar Full Bleed",
+   "layout": "fullbleed",
+   "palette": "noir-gold",
+   "hero": "kenburns",
+   "motion": "fade",
+   "type": "serif",
+   "active": true,
+   "weight": 1
+  },
+  {
+   "code": "crimson-poster",
+   "name": "Crimson Poster",
+   "layout": "poster",
+   "palette": "crimson",
+   "hero": "framed",
+   "motion": "rise",
+   "type": "display",
+   "active": true,
+   "weight": 1
+  },
+  {
+   "code": "ivory-editorial",
+   "name": "Ivory Editorial",
+   "layout": "magazine",
+   "palette": "ivory",
+   "hero": "photo-left",
+   "motion": "fade",
+   "type": "serif",
+   "active": true,
+   "weight": 1
+  },
+  {
+   "code": "thali-mosaic",
+   "name": "Thali Mosaic",
+   "layout": "mosaic",
+   "palette": "noir-gold",
+   "hero": "mosaic",
+   "motion": "stagger",
+   "type": "sans",
+   "active": true,
+   "weight": 1
+  },
+  {
+   "code": "banana-leaf",
+   "name": "Banana Leaf Arch",
+   "layout": "arch",
+   "palette": "ivory-red",
+   "hero": "arch",
+   "motion": "rise",
+   "type": "serif",
+   "active": true,
+   "weight": 1
+  },
+  {
+   "code": "filmstrip",
+   "name": "Kitchen Filmstrip",
+   "layout": "filmstrip",
+   "palette": "noir",
+   "hero": "strip",
+   "motion": "slide",
+   "type": "sans",
+   "active": true,
+   "weight": 1
+  },
+  {
+   "code": "gold-frame",
+   "name": "Gold Leaf Frame",
+   "layout": "frame",
+   "palette": "noir-gold",
+   "hero": "framed",
+   "motion": "shimmer",
+   "type": "serif",
+   "active": true,
+   "weight": 1
+  },
+  {
+   "code": "steam-rise",
+   "name": "Steam Rise",
+   "layout": "fullbleed",
+   "palette": "crimson-dark",
+   "hero": "kenburns",
+   "motion": "steam",
+   "type": "display",
+   "active": true,
+   "weight": 1
+  },
+  {
+   "code": "duo-tone",
+   "name": "Duo Tone",
+   "layout": "duo",
+   "palette": "red-gold",
+   "hero": "duotone",
+   "motion": "fade",
+   "type": "sans",
+   "active": true,
+   "weight": 1
+  },
+  {
+   "code": "centre-stage",
+   "name": "Centre Stage",
+   "layout": "centered",
+   "palette": "noir-gold",
+   "hero": "spotlight",
+   "motion": "zoom",
+   "type": "display",
+   "active": true,
+   "weight": 1
+  },
+  {
+   "code": "palace-gate",
+   "name": "Palace Gate",
+   "layout": "arch",
+   "palette": "crimson",
+   "hero": "arch",
+   "motion": "reveal",
+   "type": "serif",
+   "active": true,
+   "weight": 1
+  },
+  {
+   "code": "newsroom",
+   "name": "BBNB Newsroom",
+   "layout": "magazine",
+   "palette": "white-red",
+   "hero": "photo-right",
+   "motion": "slide",
+   "type": "sans",
+   "active": true,
+   "weight": 1
+  },
+  {
+   "code": "spice-grid",
+   "name": "Spice Grid",
+   "layout": "mosaic",
+   "palette": "ivory",
+   "hero": "mosaic",
+   "motion": "stagger",
+   "type": "sans",
+   "active": true,
+   "weight": 1
+  },
+  {
+   "code": "tasting-menu",
+   "name": "Tasting Menu",
+   "layout": "centered",
+   "palette": "ivory-gold",
+   "hero": "photo-band",
+   "motion": "fade",
+   "type": "serif",
+   "active": true,
+   "weight": 1
+  },
+  {
+   "code": "championship",
+   "name": "Championship Poster",
+   "layout": "poster",
+   "palette": "noir-gold",
+   "hero": "framed",
+   "motion": "zoom",
+   "type": "display",
+   "active": true,
+   "weight": 1
+  },
+  {
+   "code": "heritage-scroll",
+   "name": "Heritage Scroll",
+   "layout": "split",
+   "palette": "ivory-red",
+   "hero": "photo-left",
+   "motion": "rise",
+   "type": "serif",
+   "active": true,
+   "weight": 1
+  },
+  {
+   "code": "night-market",
+   "name": "Night Market",
+   "layout": "filmstrip",
+   "palette": "noir-red",
+   "hero": "strip",
+   "motion": "slide",
+   "type": "display",
+   "active": true,
+   "weight": 1
+  },
+  {
+   "code": "crown-banner",
+   "name": "Crown Banner",
+   "layout": "fullbleed",
+   "palette": "red-gold",
+   "hero": "kenburns",
+   "motion": "shimmer",
+   "type": "display",
+   "active": true,
+   "weight": 1
+  },
+  {
+   "code": "minimal-white",
+   "name": "Minimal White",
+   "layout": "duo",
+   "palette": "white-gold",
+   "hero": "photo-right",
+   "motion": "fade",
+   "type": "sans",
+   "active": true,
+   "weight": 1
+  }
+ ]
+}

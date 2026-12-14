@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Recipe Raja – Best Chef India · The Battle for the Best Taste</title>
+<meta name="description" content="Recipe Raja – Best Chef India: the annual national cooking championship by BBNB News. Register, cook your region's pride and compete for the title.">
+<meta name="theme-color" content="#0b0706">
+<meta property="og:title" content="Recipe Raja – Best Chef India">
+<meta property="og:description" content="The Battle for the Best Taste. A national cooking championship powered by BBNB News.">
+<meta property="og:image" content="img/panindia.webp">
+<link rel="icon" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Poppins:wght@300;400;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script src="config.js"></script>
+</head>
+<body class="loading">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="./"><img src="img/emblem.png" alt="" width="40" height="40"><span><b>RECIPE RAJA</b><small>Best Chef India</small></span></a>
+  <nav class="nav">
+    <a href="#about" data-i18n="nav.about">About</a><a href="#journey" data-i18n="nav.journey">Journey</a>
+    <a href="#judging" data-i18n="nav.judging">Judging</a><a href="#flavours" data-i18n="nav.flavours">Flavours of India</a>
+    <a href="#halloffame" data-i18n="nav.halloffame">Hall of Fame</a><a href="#verify" data-i18n="nav.verify">Verify certificate</a>
+  </nav>
+  <div class="tools">
+    <button class="langbtn" id="langBtn" aria-haspopup="dialog"><span class="globe" aria-hidden="true">अ/A</span><span id="langName">English</span></button>
+    <button class="iconbtn" id="themeBtn" aria-label="Light or dark mode">◐</button>
+  </div>
+</header>
+<div class="fallback-note" id="fallbackNote" hidden data-i18n="fallback.notice"></div>
+
+<main id="main">
+  <section id="hero" class="hero" aria-label="Recipe Raja"></section>
+
+  <section id="about" class="section about">
+    <div class="wrap two">
+      <div><p class="eyebrow">BBNB News</p><h2 data-i18n="about.title"></h2><p class="lead" data-i18n="about.body"></p></div>
+      <div class="stat-cards">
+        <div class="stat"><b>23</b><span>languages</span></div><div class="stat"><b>36</b><span>states &amp; UTs</span></div>
+        <div class="stat"><b>6</b><span>rounds</span></div><div class="stat"><b>12+</b><span>age</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="journey" class="section journey">
+    <div class="wrap"><h2 data-i18n="journey.title"></h2>
+      <ol class="rounds">
+        <li><span>1</span><b data-i18n="round.1"></b></li><li><span>2</span><b data-i18n="round.2"></b></li><li><span>3</span><b data-i18n="round.3"></b></li>
+        <li><span>4</span><b data-i18n="round.4"></b></li><li><span>5</span><b data-i18n="round.5"></b></li><li class="finale"><span>6</span><b data-i18n="round.6"></b></li>
+      </ol>
+      <div class="who"><h3 data-i18n="who.title"></h3><p data-i18n="who.age"></p>
+        <ul class="chips"><li data-i18n="cat.home_chef"></li><li data-i18n="cat.professional_chef"></li><li data-i18n="cat.student_chef"></li><li data-i18n="cat.culinary_creator"></li><li data-i18n="cat.traditional_cook"></li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="judging" class="section judging">
+    <div class="wrap"><h2 data-i18n="judging.title"></h2><p class="lead" data-i18n="judging.total"></p>
+      <div class="criteria" id="criteria"></div>
+    </div>
+  </section>
+
+  <section id="flavours" class="section flavours">
+    <div class="wrap"><h2 data-i18n="flavours.title"></h2><p class="lead" data-i18n="flavours.lead"></p>
+      <div class="gallery" id="gallery"></div>
+    </div>
+  </section>
+
+  <section id="halloffame" class="section hof">
+    <div class="wrap"><h2 data-i18n="hof.title"></h2><p class="lead" data-i18n="hof.lead"></p>
+      <div class="editions" id="editions"></div>
+    </div>
+  </section>
+
+  <section id="verify" class="section verify">
+    <div class="wrap narrow"><h2 data-i18n="verify.title"></h2><p class="lead" data-i18n="verify.lead"></p>
+      <form id="verifyForm" class="verify-form"><input id="certNo" data-i18n-placeholder="verify.placeholder" autocomplete="off" maxlength="40" required><button data-i18n="verify.button">Verify</button></form>
+      <p id="verifyOut" class="verify-out" role="status"></p>
+    </div>
+  </section>
+
+  <section class="section app">
+    <div class="wrap two"><div><h2 data-i18n="app.title"></h2><p class="lead" data-i18n="app.lead"></p></div>
+      <div class="app-badge"><img src="img/emblem.png" alt="" width="96" height="96"><span>Android · iOS</span></div></div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="fbrand"><img src="img/emblem.png" alt="" width="48" height="48"><div><b>Recipe Raja – Best Chef India</b><small data-i18n="hero.tagline"></small></div></div>
+    <p class="powered" data-i18n="footer.powered"></p>
+    <p class="links"><a href="privacy.html" data-i18n="footer.privacy"></a> · <a href="terms.html" data-i18n="footer.terms"></a> · <a href="mailto:newsbbntv@gmail.com" data-i18n="footer.contact"></a></p>
+    <p class="copy">© <span id="yr"></span> BBNB News. <span id="tplName" class="tplname"></span></p>
+  </div>
+</footer>
+
+<div class="langsheet" id="langSheet" role="dialog" aria-modal="true" aria-labelledby="langTitle" hidden>
+  <div class="sheet">
+    <img src="img/emblem.png" alt="" width="64" height="64">
+    <h2 id="langTitle">Choose Your Language / మీ భాషను ఎంచుకోండి</h2>
+    <input id="langSearch" type="search" placeholder="Search · खोजें · వెతకండి" autocomplete="off">
+    <div class="langgrid" id="langGrid"></div>
+  </div>
+</div>
+<script src="app.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+{
+ "regions": {
+  "andhra_telangana": {"name":"Andhra Pradesh & Telangana","dishes":["Pulihora","Gongura pachadi","Hyderabadi biryani","Pesarattu"],"images":["andhra","telangana"]},
+  "tamil_nadu": {"name":"Tamil Nadu","dishes":["Ghee roast dosa","Sambar","Filter coffee"],"images":["tamilnadu"]},
+  "kerala": {"name":"Kerala","dishes":["Onam sadya","Avial","Payasam"],"images":["kerala"]},
+  "karnataka": {"name":"Karnataka","dishes":["Bisi bele bath","Ragi mudde","Mysore pak"],"images":["karnataka"]},
+  "maharashtra_goa": {"name":"Maharashtra & Goa","dishes":["Puran poli","Misal pav","Goan fish curry"],"images":["maharashtra"]},
+  "gujarat": {"name":"Gujarat","dishes":["Khaman dhokla","Undhiyu","Thepla"],"images":["gujarat"]},
+  "punjab": {"name":"Punjab","dishes":["Sarson da saag","Makki di roti","Lassi"],"images":["punjab"]},
+  "rajasthan": {"name":"Rajasthan","dishes":["Dal baati churma","Gatte ki sabzi","Ker sangri"],"images":["rajasthan"]},
+  "bengal": {"name":"West Bengal","dishes":["Shorshe ilish","Mishti doi","Rosogolla"],"images":["bengal"]},
+  "odisha": {"name":"Odisha","dishes":["Pakhala bhata","Dalma","Chhena poda"],"images":["odisha"]},
+  "assam": {"name":"Assam & Bodoland","dishes":["Masor tenga","Khar","Duck with ash gourd"],"images":["assam","northeast"]},
+  "manipur": {"name":"Manipur","dishes":["Eromba","Singju","Chak-hao kheer"],"images":["manipur","northeast"]},
+  "northeast": {"name":"Northeast India","dishes":["Smoked pork with bamboo shoot","Joha rice"],"images":["northeast","manipur","assam"]},
+  "kashmir": {"name":"Jammu & Kashmir","dishes":["Rogan josh","Gushtaba","Kahwa"],"images":["kashmir"]},
+  "north_india": {"name":"Uttar Pradesh & Bihar","dishes":["Litti chokha","Galouti kebab","Chole bhature"],"images":["uttar"]},
+  "sindh": {"name":"Sindhi kitchens","dishes":["Sindhi kadhi","Sai bhaji","Koki"],"images":["sindhi"]},
+  "himalaya": {"name":"Sikkim & Darjeeling","dishes":["Momos","Thukpa","Sel roti"],"images":["sikkim"]},
+  "jharkhand": {"name":"Jharkhand","dishes":["Dhuska","Pitha","Sal-leaf rice"],"images":["jharkhand"]},
+  "pan_india": {"name":"All of India","dishes":[],"images":["panindia","hero"]}
+ },
+ "language_regions": {
+  "en":["pan_india"],"hi":["north_india","rajasthan","punjab"],"te":["andhra_telangana"],"ta":["tamil_nadu"],"kn":["karnataka"],
+  "ml":["kerala"],"bn":["bengal"],"mr":["maharashtra_goa"],"gu":["gujarat"],"pa":["punjab"],"or":["odisha"],"as":["assam"],
+  "ur":["kashmir","north_india"],"ks":["kashmir"],"sd":["sindh"],"ne":["himalaya"],"kok":["maharashtra_goa"],"mai":["north_india"],
+  "doi":["kashmir","punjab"],"brx":["assam"],"mni":["manipur"],"sat":["jharkhand"],"sa":["north_india","pan_india"]
+ },
+ "gallery_order": ["andhra_telangana","tamil_nadu","kerala","karnataka","maharashtra_goa","gujarat","rajasthan","punjab","kashmir","north_india","bengal","odisha","assam","manipur","himalaya","jharkhand","sindh"]
+}
